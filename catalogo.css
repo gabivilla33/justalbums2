@@ -1,0 +1,522 @@
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #F7F6E4;
+    margin: 0;
+    padding: 0;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+header img{
+   width: 280px;
+}
+
+header{
+    background-color: #CFB699;
+    text-align: center;
+    padding:0;
+ margin: 0;
+
+}
+
+header p{
+   
+    padding: 0px;
+   
+}
+
+
+nav{
+    width: auto;
+}
+
+nav ul {
+    background-color: #B08966;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    width: auto;
+
+}
+
+    nav ul li {
+        padding: 14px 20px;
+    }
+    
+    nav ul li a {
+        color: #F7F6E4;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    
+    main{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 40px 20px;
+        gap: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+    }
+
+    .elcatalogo{
+        display: flex;
+        justify-content: center;
+        background:url(https://images.pexels.com/photos/4734715/pexels-photo-4734715.jpeg)no-repeat center center/cover;
+        padding: 5rem 2rem;
+        margin: 0;
+        position: relative;
+     
+        
+    }
+
+    .elcatalogo::before{
+         content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    }
+
+    .mapofsoul{
+        width: 330px;
+       
+    }
+
+    .loveyour{
+        width: 340px;
+        
+    }
+
+    .unforgiven{
+        width: 330px;
+        
+    }
+
+    .alterego{
+        width: 300px;
+    }
+
+    .crazyinlove{
+        width: 180px;
+        margin-top: 30px;
+    }
+
+    .bornpink{
+        width: 300px;
+    }
+
+    .thealbum{
+        width: 300px;
+    }
+
+    .neozone{
+        width: 300px;
+    }
+
+    .resonance{
+        width: 300px;
+        margin-top: 30px;
+    }
+
+    .ruby{
+        width: 300px;
+    }
+
+    .demon{
+        width: 300px;
+       
+    }
+
+    .doit{
+        width: 250px;
+        padding: 25px !important;
+    }
+
+    .minisode{
+        width: 350px;
+    }
+
+    .ive{
+        width: 260px;
+        padding: 25px !important;
+    }
+
+    .layover{
+        width: 300px;
+    }
+
+    .proof{
+        width: 280px;
+    }
+
+    .titulo1{
+        background-color: #CFB699;
+        border-radius: 10px;
+        padding: 25px 800px;
+    }
+
+    .kpop{
+        background-color:#85140D;
+         border: 1px solid #ddd;
+        border-radius: 10px;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px;
+        margin: 35px;
+        max-width: 400px;
+        box-shadow: 0 4px 8x rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease,box-shadow 0.3s ease;
+
+    }
+
+    .catalogo{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .kpop a{
+        background-color:#1f2f3a;
+        color: white;
+        border-radius: 5px;
+        padding: 8px 42px;
+        text-decoration: none;
+       display: inline-flex;    
+    justify-content: center;
+    align-items: center;
+
+    }
+
+    .kpop:hover{
+         transform: scale(1.03);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+
+    }
+
+    .thriller{
+        width: 300px;
+
+    }
+
+    .nostalgia{
+        width: 300px;
+    }
+
+    .adele{
+        width: 300px;
+        margin-top:50px;
+    }
+
+    .thefame{
+        width: 300px;
+        margin-top:-30px;
+    }
+
+    .fear{
+        width: 300px;
+    }
+
+    .divide{
+        width: 350px;
+        margin-top:-30px;
+    }
+
+    .purpose{
+        width: 300px;
+    }
+
+    .after{
+        width: 300px;
+    }
+
+    .sos{
+        width: 280px;
+        margin-top: 40px;
+        margin-right: 30px;
+    }
+
+    .dangerous{
+        width: 350px;
+        margin-right:-20px;
+
+    }
+
+    .delrey{
+        width: 300px;
+    }
+
+    .coldplay{
+        width: 300px;
+      
+    }
+
+    .unext{
+        width: 300px;
+        margin-top:25px;
+    }
+
+    .house{
+        width: 340px;
+        margin-top: -25px;
+    }
+
+    .emails{
+        width: 360px;
+        margin-top: -30px;
+    }
+
+    .otrocatalogo{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .titulopop{
+        background-color: #CFB699;
+        padding: 6px 800px;
+        border-radius: 10px;
+    }
+
+    .pop{
+        background-color: #85140D;
+         border: 1px solid #ddd;
+        border-radius: 10px;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px;
+        margin: 30px;
+        max-width: 400px;
+        box-shadow: 0 4px 8x rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease,box-shadow 0.3s ease;
+    }
+
+    .pop:hover{
+         transform: scale(1.03);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .pop a{
+         background-color:#1f2f3a;
+        color: white;
+        border-radius: 5px;
+        padding: 8px 42px;
+        text-decoration: none;
+       display: inline-flex;    
+    justify-content: center;
+    align-items: center;
+    }
+
+    .verano{
+        width:300px;
+    }
+
+    .vice{
+        width: 300px;
+        margin-top: 20px;
+    }
+
+    .vibras{
+        width: 300px;
+    }
+
+    .barrio{
+        width: 300px;
+        margin-top: 30px;
+    }
+
+    .ultimo{
+        width: 300px;
+        margin-top: 20px;
+    }
+
+    .cosa{
+        width: 350px;
+    }
+
+    .colores{
+        width: 330px;
+    }
+
+    .legen{
+       width: 300px;
+    }
+
+    .motomami{
+        width: 300px;
+    }
+
+    .odisea{
+        width: 270px;
+        margin-top: 20px;
+    }
+
+    .felici{
+        width: 260px;
+    }
+
+    .nadie{
+        width: 300px;
+    }
+
+    .rapes{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .trapes{
+         background-color: #85140D;
+         border: 1px solid #ddd;
+        border-radius: 10px;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px;
+        margin: 30px;
+        max-width: 400px;
+        box-shadow: 0 4px 8x rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease,box-shadow 0.3s ease;
+    }
+
+   .titulo2{
+    background-color: #CFB699;
+        padding: 6px 800px;
+        border-radius: 10px;
+   }
+
+   .trapes:hover{
+     transform: scale(1.03);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+   }
+
+   .trapes a{
+    background-color:#1f2f3a;
+        color: white;
+        border-radius: 5px;
+        padding: 8px 42px;
+        text-decoration: none;
+       display: inline-flex;    
+    justify-content: center;
+    align-items: center;
+   }
+
+   .astro{
+    width: 300px;
+   }
+
+   .beautiful{
+    width: 300px;
+   }
+
+   .eminem{
+    width: 300px;
+   }
+
+   .scorpion{
+    width: 300px;
+   }
+
+   .rodeo{
+    width: 300px;
+   }
+
+   .recovery{
+    width: 300px;
+   }
+
+   .die{
+    width: 300px;
+   }
+
+   .juice{
+    width: 300px;
+   }
+
+   .heroes{
+    width: 300px;
+   }
+
+   .lamar{
+    width: 300px;
+   }
+
+   .season{
+    width: 300px;
+   }
+
+   .rapen{
+    display: flex;
+        flex-wrap: wrap;
+   }
+
+   .titulo3{
+    background-color: #CFB699;
+        padding: 6px 800px;
+        border-radius: 10px;
+   }
+
+
+   .trapen{
+    background-color: #85140D;
+         border: 1px solid #ddd;
+        border-radius: 10px;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px;
+        margin: 30px;
+        max-width: 400px;
+        box-shadow: 0 4px 8x rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease,box-shadow 0.3s ease;
+   }
+
+   .trapen:hover{
+     transform: scale(1.03);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+   }
+
+   .trapen a{
+     background-color:#1f2f3a;
+        color: white;
+        border-radius: 5px;
+        padding: 8px 42px;
+        text-decoration: none;
+       display: inline-flex;    
+    justify-content: center;
+    align-items: center;
+   }
+    
+   .oferta1{
+  background-color: #85140D;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between; /* texto izquierda, imagen derecha */
+  align-items: center;
+  padding: 8px 500px;
+  margin: 30px;
+}
+
+
+  .texto-oferta{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.tresalbums{
+  margin-left: auto;
+ 
+}
+@media (max-width: 768px) {
+ main  {
+    max-width: 700px;
+  }
+}
+  
+
+
+
+   
